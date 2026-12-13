@@ -2,9 +2,9 @@
 
 # Next Round — Your Interview Coach
 
-**Start with something you actually did.** Share a few rough notes, a CV excerpt or an answer you’re struggling with. Next Round asks about your part in the work before drafting an answer in your own words.
+Next Round is an **AI interview coach** that builds practice questions and feedback around your own experience. Rehearse 11 types of interview, from HR screens to technical and final rounds.
 
-Take the same experience through **11 interview rounds**. A recruiter might ask why the work mattered. An engineer might ask how you tested it. The facts stay the same.
+Share a few notes or a CV excerpt. The coach asks what you personally did before helping you phrase an answer. Practise with follow-up questions in Codex or another AI chat, or use the offline script to rehearse on your own.
 
 **[Try a customer interview](examples/fde.md)** · [Open the coaching skill](.agents/skills/next-round/SKILL.md)
 
