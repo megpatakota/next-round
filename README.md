@@ -12,17 +12,17 @@ Share a few notes or a CV excerpt. The coach asks what you personally did before
 
 Open this repository in Codex and type `$next-round`. In another AI chat, attach [SKILL.md](.agents/skills/next-round/SKILL.md) and ask the assistant to follow it.
 
-Share any details you know — **round, company, role and interview length**. Here’s how a session might start.
+Start with your **job title** and a **link to the job ad** if you have one. No need to summarise the role. Here’s how a session might start.
 
 > **You** — $next-round I’m interviewing with the hiring manager.
 >
-> **Coach** — Which company and role, and how long is the interview? Share whatever you know.
+> **Coach** — What’s the job title? If you have the job ad link and interview length, share those too.
 >
-> **You** — Acme, Forward Deployed Engineer. The interview is 30 minutes. The role involves building pilots with customers.
+> **You** — Forward Deployed Engineer, 30 minutes. [Paste job ad link here]
 >
 > **Coach** — Tell me about a time you had to narrow a customer’s request to something you could deliver. What did you choose to build first?
 
-You can also give everything in one line.
+If the coach can’t open the link, paste the key responsibilities or continue with the title alone. You can also start without a link.
 
 ```text
 $next-round Hiring manager at Acme for a Forward Deployed Engineer role.
