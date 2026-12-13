@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 290" width="1080" height="290" role="img" aria-labelledby="title desc">
+<title id="title">Next Round — Your Interview Coach by Meg Patakota</title>
+<desc id="desc">A small robot sits beside a lake overlooking a hillside town.</desc>
+<defs>
+  <linearGradient id="sky"><stop stop-color="#fdfcf9"/><stop offset=".43" stop-color="#fdfcf9"/><stop offset="1" stop-color="#e8f3f1"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#fdfcf9"/><stop offset="1" stop-color="#fdfcf9" stop-opacity="0"/></linearGradient>
+  <g id="pine"><path fill="#153f4d" d="M-2 0v-38h4V0z"/><path fill="currentColor" d="M0-118-15-72l7-3-16 34 10-3-18 34Q0-17 32-10L14-44l10 3L8-75l7 3Z"/></g>
+  <g id="house"><path fill="#fff2db" d="M0 0v-26h34V0z"/><path fill="#bd604b" d="M-4-26l9-10h25l8 10z"/><path stroke="#386168" stroke-width="4" d="M8-19v7m9-7v7m9-7v7"/></g>
+</defs>
+<rect width="1080" height="290" fill="url(#sky)"/>
+<circle cx="808" cy="93" r="51" fill="#f7d5af"/>
+<path fill="#c5deda" d="M483 175Q591 154 664 91Q690 71 735 113L790 141Q849 119 898 75Q925 51 970 92L1080 157V208H483Z"/>
+<path fill="#82b6ae" d="M484 132Q590 77 698 145T919 128L1080 76V197H484Z"/>
+<path fill="#467c78" d="M530 183Q622 128 721 170T927 143L1080 107V210H530Z"/>
+<g transform="translate(736 170) scale(.74)">
+  <use href="#house" x="44" y="-29"/><use href="#house" x="83" y="-18"/><use href="#house" x="2"/><use href="#house" x="37" y="2"/><use href="#house" x="72" y="7"/><use href="#house" x="110" y="5"/>
+</g>
+<path fill="#235b5a" d="M488 136Q598 132 682 164T953 154L1080 90V198H488Z"/>
+<path fill="#aed7d2" d="M478 185h602v105H478z"/>
+<path fill="#84bbb8" d="M490 185h220l-47 10 95 4-159 8 89 17-198 49zM856 185h224v105H795l92-37-100-4 144-22-107-19 76-5z"/>
+<path stroke="#fff2db" stroke-width="3" stroke-linecap="round" d="M754 194h48m-68 15h31m10 10h42m-112 22h70m-130 24h85m-94-59h22"/>
+<path stroke="#153f4d" fill="none" stroke-width="2" d="M691 48q9-2 14 6 3-9 12-10m-58 18q7 0 10 5 3-7 10-7"/>
+<use href="#pine" color="#548780" transform="translate(956 184) scale(1.25)"/>
+<use href="#pine" color="#235b5a" transform="translate(1011 206) scale(1.83)"/>
+<use href="#pine" color="#153f4d" transform="translate(1074 231) scale(2.28)"/>
+<path fill="#153f4d" d="M1080 177Q1010 181 958 234L846 290H1080Z"/>
+<path stroke="#834b3a" stroke-width="10" d="M811 237v44m118-44v53"/>
+<path d="M789 231h291v13H789z" fill="#d98770"/><path d="M789 244h291" stroke="#743e34" stroke-width="5"/>
+<g transform="translate(891 184)" stroke="#153f4d" stroke-width="4" stroke-linecap="round">
+  <path d="M-8 44v19h-9m36-19v19h-9" fill="none"/>
+  <rect x="-19" y="7" width="47" height="38" rx="11" fill="#fff2db"/>
+  <path d="M-16 19l-15 14m55-15 12 19M0-27v-14"/>
+  <circle cy="-42" r="5" fill="#d98770"/>
+  <rect x="-32" y="-28" width="63" height="42" rx="15" fill="#fff2db"/>
+  <rect x="-25" y="-19" width="45" height="24" rx="11" fill="#153f4d"/>
+  <path stroke="#a7e3d4" d="M-14-9v4M5-9v4"/>
+  <circle cx="3" cy="29" r="4" fill="#d98770" stroke="none"/>
+</g>
+<rect x="465" width="83" height="290" fill="#fdfcf9"/><rect x="548" width="152" height="290" fill="url(#fade)"/>
+<g fill="#11110f" font-family="Cormorant Garamond,Georgia,Times New Roman,serif">
+  <text x="48" y="68" font-size="44" letter-spacing="-2">MP</text>
+  <path stroke="#727b79" d="M129 33v43"/>
+  <text x="148" y="60" font-family="Manrope,Arial,sans-serif" font-size="21" font-weight="600">Meg Patakota</text>
+  <text x="46" y="172" font-size="83" letter-spacing="-3">Next <tspan fill="#006a66" font-style="italic">Round</tspan></text>
+  <text x="50" y="227" font-family="Manrope,Arial,sans-serif" font-size="26" fill="#374c49">Your Interview Coach</text>
+</g>
+</svg>

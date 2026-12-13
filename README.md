@@ -1,1 +1,126 @@
-# next-round
+![Next Round — Your Interview Coach by Meg Patakota](assets/next-round.svg)
+
+# Next Round — Your Interview Coach
+
+**Start with something you actually did.** Share a few rough notes, a CV excerpt or an answer you’re struggling with. Next Round asks about your part in the work before drafting an answer in your own words.
+
+Take the same experience through **11 interview rounds**. A recruiter might ask why the work mattered. An engineer might ask how you tested it. The facts stay the same.
+
+**[Try a customer interview](examples/fde.md)** · [Open the coaching skill](.agents/skills/next-round/SKILL.md)
+
+## Try it in five minutes
+
+Open this repository in Codex and paste the prompt below. In another AI chat, attach [SKILL.md](.agents/skills/next-round/SKILL.md) and ask the assistant to follow it.
+
+```text
+$next-round I’m interviewing for a product engineer role.
+I helped a team fix a reporting problem. Ask me one question at a time
+about what I did before drafting my hiring manager answer.
+```
+
+The coach might ask, **“What did you change yourself?”** You can answer in a sentence. If you already shared that detail, it moves on to what changed for the people using your work.
+
+Want to practise straight away? Say `$next-round Run a five-minute HR mock`. Your first answer gives the coach something to work with. No CV required.
+
+## What a retry sounds like
+
+> **Hiring manager** · How did you know the tool saved people time?
+>
+> **First attempt** · “Half the team used it in the first week, so it must have helped.”
+>
+> **Follow-up** · Which part of the process did you time?
+
+<details>
+<summary><strong>Try answering aloud, then reveal a stronger answer</strong></summary>
+
+“We tracked adoption. Half the team tried it in week one. We didn’t measure time saved. I’d compare how long similar reports took to approve with and without the tool, including any extra review work.”
+
+**Why it works** · The candidate keeps the useful number, explains its limits and proposes a way to test the claim.
+
+**Next round** · An executive asks, “Would you fund a wider rollout?” Use the same facts to make a recommendation.
+
+</details>
+
+## Pick your round
+
+Choose the exercise in your invitation. A panel might ask you to present a decision, write code or work through a customer problem.
+
+| Round | A question to practise | Offline key |
+| --- | --- | --- |
+| HR or recruiter | Why is this the right move for you now? | `hr` |
+| Hiring manager | What did you personally decide, and what changed? | `manager` |
+| Behavioural | When did a disagreement change your approach? | `behavioural` |
+| Live coding | How would you test your solution against duplicate events? | `coding` |
+| System design | What happens if a dependency fails halfway through? | `design` |
+| Applied AI | How would you find the cause of an incorrect citation? | `ai` |
+| Customer discovery | What would you ask before promising a demo? | `customer` |
+| Product | Trials doubled but repeat use fell. Where do you start? | `product` |
+| Leadership | Which decision did you trust someone else to make? | `leadership` |
+| Presentation | What do you want the audience to decide? | `presentation` |
+| Final or executive | What would make you stop funding a popular pilot? | `final` |
+
+For a complete example, [step into a Forward Deployed Engineer interview](examples/fde.md). Meet a customer who wants an AI report writer in two weeks, uncover the real problem and defend your approach.
+
+## From first call to final round
+
+| When | Ask the coach |
+| --- | --- |
+| Before the interview | **Brief** — “Use this invitation and job description. Give me a short prep sheet and flag my biggest evidence gap.” |
+| During practice | **Mock** — “Act as the customer. Stay in character and save feedback until the end.” |
+| After the interview | **Debrief** — “I struggled to explain business impact. Save one question for the final round under acme-fde.” |
+| Next session | **Resume** — “Resume acme-fde. Challenge me on the question I struggled with last time.” |
+
+Resuming needs access to your saved notes. If your chat can’t read local files, paste the last drill into your next session.
+
+## Practise offline
+
+From the repository root, run [start.sh](start.sh) in a POSIX shell. Replace `acme-fde` with a short application name. Keep it the same across rounds.
+
+```sh
+sh start.sh acme-fde hr
+sh start.sh acme-fde manager
+```
+
+The script prints a starter question and keeps a log in `private/acme-fde/rounds.md`. You write your answers and assess them yourself. No AI service or API key is involved.
+
+<details>
+<summary><strong>Carry a question forward and keep notes private</strong></summary>
+
+End your notes with a line like this, and the script will show it at the next session for that application.
+
+```text
+Next drill — Explain how I would measure time saved.
+```
+
+Add `Next drill — done` to clear the reminder. Keep reusable examples in `private/stories.md`. For each, record the decision, what changed and how you know.
+
+Git ignores the local `private/` directory. It provides no encryption or backup. Remove confidential details before sharing material with an AI assistant or posting an issue.
+
+</details>
+
+<details>
+<summary><strong>For contributors · How the repository works</strong></summary>
+
+The [coaching skill](.agents/skills/next-round/SKILL.md) defines the interview behaviour and starter questions. The [offline script](start.sh) reads the same round table. If you add a round, update the script’s accepted keys, this guide and the [workflow tests](tests/test_workflow.py).
+
+Run the checks from the repository root with Python 3 and a POSIX shell.
+
+```sh
+python3 -B -m unittest discover -s tests -v
+```
+
+The tests check all 11 starter questions, note preservation, separation between applications, input validation and local Markdown links.
+
+Before publishing, follow the [public file review](AGENTS.md). The tests check which files Git tracks when run in a checkout.
+
+</details>
+
+## Further reading
+
+[Microsoft’s interview tips](https://careers.microsoft.com/v2/global/en/hiring-tips/interview-tips.html) cover reflection in behavioural answers. [Amazon’s interview loop](https://www.amazon.jobs/content/en/how-we-hire/interview-loop) explains how different interviewers assess different skills.
+
+Related projects include [Open Career Skills](https://github.com/squerne/open-career-skills), [Behavior Question Skill](https://github.com/yanliudesign/behavior-question-skill), [PM Interview Prep](https://github.com/tapankamdar/pm-interview-prep) and [Interview Prep Skills](https://github.com/Hazenix/interview-prep-skills).
+
+---
+
+Built by [Meg Patakota](https://megpatakota.com/)
