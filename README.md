@@ -12,13 +12,13 @@ Share a few notes or a CV excerpt. The coach asks what you personally did before
 
 Open this repository in Codex and type `$next-round`. In another AI chat, attach [SKILL.md](.agents/skills/next-round/SKILL.md) and ask the assistant to follow it.
 
-Share any of three details in any order — **round, company and role**. Here’s how a session might start.
+Share any details you know — **round, company, role and interview length**. Here’s how a session might start.
 
 > **You** — $next-round I’m interviewing with the hiring manager.
 >
-> **Coach** — Which company and role is this for? You can skip either.
+> **Coach** — Which company and role, and how long is the interview? Share whatever you know.
 >
-> **You** — Acme, Forward Deployed Engineer. The role involves building pilots with customers.
+> **You** — Acme, Forward Deployed Engineer. The interview is 30 minutes. The role involves building pilots with customers.
 >
 > **Coach** — Tell me about a time you had to narrow a customer’s request to something you could deliver. What did you choose to build first?
 
@@ -26,7 +26,10 @@ You can also give everything in one line.
 
 ```text
 $next-round Hiring manager at Acme for a Forward Deployed Engineer role.
+The interview is 45 minutes. I have 10 minutes to practise.
 ```
+
+**The two times do different jobs.** A 45-minute conversation might need a second example. With ten minutes to practise, rehearse the hardest follow-up first. See the [hiring manager guide](.agents/skills/next-round/hiring-manager.md) for 15, 30, 45 and 60-minute plans. In a standalone chat, attach it alongside the skill for the full question bank.
 
 Paste an invitation or job description if you want a closer match. To skip setup, try `$next-round Start a hiring manager mock now`. Bring your own example when you answer. No CV required.
 

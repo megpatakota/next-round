@@ -58,11 +58,20 @@ class Practice(unittest.TestCase):
     @unittest.skipUnless((ROOT / ".git").exists(), "requires a Git checkout")
     def test_public_files(self):
         public = {
-            str(SKILL), ".gitignore", "AGENTS.md", "README.md", "assets/next-round.svg",
+            str(SKILL), str(SKILL.with_name("hiring-manager.md")), ".gitignore", "AGENTS.md", "README.md", "assets/next-round.svg",
             "examples/fde.md", "start.sh", "tests/test_workflow.py",
         }
         tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT, text=True)
         self.assertEqual(set(tracked.rstrip("\0").split("\0")), public)
+
+    def test_manager_agendas(self):
+        guide = (ROOT / SKILL.with_name("hiring-manager.md")).read_text()
+        rows = re.findall(r"^\| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", guide, re.M)
+        self.assertEqual([int(row[0]) for row in rows], [15, 30, 45, 60])
+        for row in rows:
+            slot, opening, discussion, questions = map(int, row)
+            self.assertEqual(slot, opening + discussion + questions)
+            self.assertGreater(questions, 0)
 
     def test_docs(self):
         for path in (ROOT / "README.md", ROOT / SKILL):
