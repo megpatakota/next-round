@@ -8,19 +8,27 @@ Share a few notes or a CV excerpt. The coach asks what you personally did before
 
 **[Try a customer interview](examples/fde.md)** · [Open the coaching skill](.agents/skills/next-round/SKILL.md)
 
-## Try it in five minutes
+## Start with your next interview
 
-Open this repository in Codex and paste the prompt below. In another AI chat, attach [SKILL.md](.agents/skills/next-round/SKILL.md) and ask the assistant to follow it.
+Open this repository in Codex and type `$next-round`. In another AI chat, attach [SKILL.md](.agents/skills/next-round/SKILL.md) and ask the assistant to follow it.
+
+Share any of three details in any order — **round, company and role**. Here’s how a session might start.
+
+> **You** — $next-round I’m interviewing with the hiring manager.
+>
+> **Coach** — Which company and role is this for? You can skip either.
+>
+> **You** — Acme, Forward Deployed Engineer. The role involves building pilots with customers.
+>
+> **Coach** — Tell me about a time you had to narrow a customer’s request to something you could deliver. What did you choose to build first?
+
+You can also give everything in one line.
 
 ```text
-$next-round I’m interviewing for a product engineer role.
-I helped a team fix a reporting problem. Ask me one question at a time
-about what I did before drafting my hiring manager answer.
+$next-round Hiring manager at Acme for a Forward Deployed Engineer role.
 ```
 
-The coach might ask, **“What did you change yourself?”** You can answer in a sentence. If you already shared that detail, it moves on to what changed for the people using your work.
-
-Want to practise straight away? Say `$next-round Run a five-minute HR mock`. Your first answer gives the coach something to work with. No CV required.
+Paste an invitation or job description if you want a closer match. To skip setup, try `$next-round Start a hiring manager mock now`. Bring your own example when you answer. No CV required.
 
 ## What a retry sounds like
 
