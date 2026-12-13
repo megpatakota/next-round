@@ -33,6 +33,12 @@ The interview is 45 minutes. I have 10 minutes to practise.
 
 Paste an invitation or job description if you want a closer match. To skip setup, try `$next-round Start a hiring manager mock now`. Bring your own example when you answer. No CV required.
 
+## Bring your own references
+
+Share links to project notes, documents, portfolio pages or a specific repository branch. Mention the question you want help with. For example, “Use these notes and this branch to help me explain which decision I owned.”
+
+The coach uses what it can access, flags missing evidence and asks about gaps. If a link is restricted, you can paste a redacted excerpt. Share only material you’re allowed to disclose. The offline script does not open links.
+
 ## Check your experience against the role
 
 Before drafting personal answers, the coach checks the key requirements against what you’ve shared. It asks one question at a time about missing evidence and distinguishes direct experience, transferable skills and genuine gaps. You can skip any question.
