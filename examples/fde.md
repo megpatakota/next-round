@@ -6,9 +6,9 @@ This fictional candidate worked on an **internal** reporting tool. Several templ
 
 | Interviewer | Practise saying | Expect a challenge |
 | --- | --- | --- |
-| Recruiter | “I like working close to users. I fixed a report that couldn’t tell the team which workflows people actually used. I’d like to bring that mix of discovery and coding to customer deployments.” | Why this particular customer base? |
-| Hiring manager | “I chose to leave some historical activity unassigned. Guessing from page visits would have made the chart look complete but misleading.” | Who needed that chart and what decision changed? |
-| Engineer | “I keyed each count by template and session at submission. Repeated uploads within a session contribute once to that template.” | If one session uses two templates, can you sum those counts to get total sessions? |
+| Recruiter | “I like being able to talk to the people using a tool and then fix it myself. On one project, our team couldn’t tell which templates people actually used. I changed how we counted that.” | Why this particular customer base? |
+| Hiring manager | “I left a gap in the chart. For some older visits, we knew people had opened the app, but we couldn’t tell which template they’d used. I didn’t want us guessing.” | Who needed that chart and what decision changed? |
+| Engineer | “I counted each template once per session, when someone submitted it. So if you uploaded three files with the same template in one session, that still counted as one use.” | If one session uses two templates, can you sum those counts to get total sessions? |
 | Executive | “We could compare usage. To decide where to invest, I’d also measure review time and errors against the current process.” | When would you stop funding the pilot? |
 
 **Where the evidence ends** — The candidate cannot claim external delivery, time savings or a downstream investment decision from this incident. A real example from a different job may be stronger for those questions.
