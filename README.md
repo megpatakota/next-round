@@ -33,6 +33,12 @@ The interview is 45 minutes. I have 10 minutes to practise.
 
 Paste an invitation or job description if you want a closer match. To skip setup, try `$next-round Start a hiring manager mock now`. Bring your own example when you answer. No CV required.
 
+## Check your experience against the role
+
+Before drafting personal answers, the coach checks the key requirements against what you’ve shared. It asks one question at a time about missing evidence and distinguishes direct experience, transferable skills and genuine gaps. You can skip any question.
+
+To reuse your answers, name a local folder outside your repository and ask the coach to save confirmed facts in `about-me.md` there. Point the coach to that folder when you resume. The offline script keeps its own local log.
+
 ## Prepare the first few minutes
 
 ```text

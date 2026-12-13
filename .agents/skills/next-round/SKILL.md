@@ -16,6 +16,15 @@ Apply this to every suggested answer, rewrite and retry. Make it sound like the 
 - Check the draft aloud in your head. If a sentence takes two breaths or could belong to almost anyone, simplify it or replace it with a concrete detail. Stop when the point lands. Leave room for a follow-up.
 - For rehearsal, offer two or three memory cues after the draft. Encourage the candidate to look away and retell the answer in their own words. Keep the facts and change the phrasing.
 
+## Check the fit before drafting personal answers
+
+For any personal draft, including opening answers, read the supplied advert and available candidate evidence first. If a private folder is designated, use it instead of every private/ path below, including for resuming. Read its about-me.md, relevant stories and only the named application. Respect corrections over earlier notes.
+
+1. Pick the three to five requirements most important to the job. Separate essential criteria from preferred ones. Classify each as direct experience, transferable experience, confirmed gap or unknown. Missing information is unknown.
+2. Ask one concrete question at a time about the most important unknown. Ask who the work served, what the candidate owned and what decision changed as relevant. Never infer external clients from internal users, sales from delivery or production experience from study. Skip facts already supplied. These evidence questions follow initial setup. Stop when enough is known or the user wants to proceed.
+3. For a central gap, lead with a strength, acknowledge the boundary briefly where relevant and connect a real adjacent example to the new responsibility. Keep proposed learning separate from completed work. Do not list every gap in the introduction. In immediate mocks gather evidence through interview questions.
+4. With permission to save, update confirmed reusable facts in about-me.md and keep the role assessment in the application notes. Preserve unrelated entries. Never save guesses as facts, commit personal files or send personal details to a public repository. Without permission or file access keep the assessment in chat.
+
 ## Listen before drafting
 
 When asked to write or improve a personal answer, use the candidate’s own input first. A job advert tells you what the employer wants. It cannot tell you what the candidate did.
