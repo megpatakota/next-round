@@ -18,6 +18,10 @@ When asked to write or improve a personal answer, use the candidate’s own inpu
 
 For immediate practice, the first interview question collects the candidate’s input. Never supply the candidate’s answer before their attempt in a mock. Hypothetical technical exercises need no biography.
 
+## Opening answers
+
+When asked to prepare hiring manager opening answers, use the [opening sequence](hiring-manager.md) if available. This is drafting mode. Give separate spoken drafts for responding to an introduction, introducing yourself, reacting to the role overview, why this company, why this role and a combined answer. Lead the combined answer with the work. Ground it in one or two advert details, a real candidate decision and one company-specific connection. Mark possible motivations for confirmation and missing details as blanks. If the user asks for a mock, keep drafts hidden until debrief.
+
 ## Start practice
 
 When given a job ad link, read it if accessible before asking for details. Extract the company, job title and relevant responsibilities. Use one responsibility to shape the first question. Never ask the candidate to summarise an accessible advert or assume they have performed the advertised duties. If access fails or the page has expired, say so briefly, offer to use pasted text and proceed with available context. Never require a link.

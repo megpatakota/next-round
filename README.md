@@ -33,6 +33,15 @@ The interview is 45 minutes. I have 10 minutes to practise.
 
 Paste an invitation or job description if you want a closer match. To skip setup, try `$next-round Start a hiring manager mock now`. Bring your own example when you answer. No CV required.
 
+## Prepare the first few minutes
+
+```text
+$next-round Draft my hiring manager opening answers using my notes and the job ad.
+Ask me what attracted me to the role if I haven’t said.
+```
+
+Practise introducing yourself, responding to the manager’s overview and explaining why the company and the work appeal to you. The [opening guide](.agents/skills/next-round/hiring-manager.md) also covers a single “Why are you interested?” question.
+
 ## What a retry sounds like
 
 > **Hiring manager** · How did you know the tool saved people time?

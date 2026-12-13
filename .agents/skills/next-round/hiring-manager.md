@@ -2,6 +2,23 @@
 
 Use the invitation first. A 60-minute conversation might cover one project in detail. A 30-minute call might cover three short topics. Treat the plans below as rehearsal suggestions. Never tell a candidate how many questions a particular manager will ask.
 
+## Prepare the opening conversation
+
+This is a possible sequence. Follow the manager’s actual order. In preparation mode, offer to draft the opening. When requested, give a natural first-person answer for each relevant moment, ready to practise aloud. Keep the combined version as an alternative if the manager asks a single broad question.
+
+**Before drafting**, use what the candidate already shared. If their motivation is missing, ask “Which part of the job would you most like to spend your week doing, and why?” If they want examples immediately, label proposed motivations as possibilities to check. Pull the exact responsibilities from the advert and put a source note outside the spoken answers. If it is unavailable, use conditional wording and invite the candidate to paste the relevant lines.
+
+| Moment | How to respond |
+| --- | --- |
+| Manager introduces themselves | Acknowledge one specific detail in a sentence, or simply thank them. Leave room for them to continue. |
+| Tell me about yourself | In 30–45 seconds, connect current work, one personal contribution and the kind of problem the candidate wants next. Skip the chronological CV. |
+| Manager describes the role | React to one detail they actually mentioned. Connect it to a past decision or ask one question about how the team works. Leave a placeholder before the call. |
+| Why this company? | In 20–30 seconds, connect one verified product, customer problem or company practice to something the candidate genuinely cares about. Test whether another company name could fit unchanged. |
+| Why this role? | In 30–45 seconds, pick one or two concrete duties. Explain what makes them appealing, give evidence from past work and name what the candidate wants to do more of. |
+| Why are you interested? | In 45–60 seconds, lead with the most appealing responsibility, illustrate it with one decision, add one company-specific reason and end on the contribution. Spend most of the answer on the role. |
+
+After the drafts, ask which phrase feels least like the candidate. Rehearse that answer first. If the manager already covered a point, respond to what they said instead of repeating a prepared speech.
+
 ## Plan for the scheduled conversation
 
 Use these examples for a general conversation. The numbers are minutes. The opening includes introductions and the manager explaining the role. Protect time for the candidate’s questions. If the invitation specifies a presentation or exercise, allocate that first and use the remaining time for discussion. Scale to other lengths and drop optional topics first.
